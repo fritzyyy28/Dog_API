@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Global reset and box sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main body styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: grey;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Background image with dark overlay for better text readability */
+body {
+    background: 
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+      url('ff.jpg') center/cover no-repeat;
+}
+
+/* Navigation bar with glass morphism effect */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+
+/* Navigation container for logo and links */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 10px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Logo styling */
+.logo {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Navigation links container */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+/* Navigation link items */
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hover effect for navigation links */
+.nav-links a:hover {
+  color: #ffeb3b;
+}
+
+/* Hero section - main landing area */
+.hero {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 0 20px;
+  color: white;
+}
+
+/* Hero heading */
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Accent color for highlighted text */
+.hero-content span {
+  color: #ffeb3b;
+}
+
+/* Button styling */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: white;
+  color: #de6262;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Button hover effect */
+.btn:hover {
+  background: #ffeb3b;
+  color: #333;
+}
+
+/* Content section styling */
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px;
+}
+
+/* Card component for content containers - TRANSPARENT VERSION */
+.card {
+  background: rgba(255, 255, 255, 0.1); /* More transparent background */
+  backdrop-filter: blur(10px); /* Glass morphism effect */
+  border-radius: 15px;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle border */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3); /* Enhanced shadow */
+  max-width: 600px;
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+  color: white; /* White text for better contrast */
+}
+
+/* Card heading color - adjusted for transparent background */
+.card h1 {
+  color: #ffeb3b; /* Yellow color for headings */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Card paragraph text - lighter color for better readability */
+.card p {
+  color: #f0f0f0;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.3);
+}
+
+/* Links inside cards */
+.card a {
+  color: #ffeb3b;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Input group for form elements */
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+/* Input field styling - adjusted for transparent background */
+.input-group input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ffeb3b; /* Yellow border */
+  width: 200px;
+  background: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+  color: #333;
+}
+
+/* Input placeholder color */
+.input-group input::placeholder {
+  color: #666;
+}
+
+/* Button in input group */
+.input-group button {
+  background: #ffeb3b;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+/* Input button hover effect */
+.input-group button:hover {
+  background: #ffd700;
+  transform: translateY(-2px);
+}
+
+/* Dog image display styling */
+.dog-display img {
+  margin-top: 20px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+  transition: transform 0.4s;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Dog image hover effect */
+.dog-display img:hover {
+  transform: scale(1.05);
+}
+
+/* Dog result text */
+.dog-display p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ffeb3b;
+}
+
+/* Contact form layout */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Contact form input fields - adjusted for transparent background */
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  resize: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+/* Contact form placeholder color */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #666;
+}
+
+/* Contact form submit button */
+.contact-form button {
+  background: #ffeb3b;
+  color: #333;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+/* Contact button hover effect */
+.contact-form button:hover {
+  background: #ffd700;
+  transform: translateY(-2px);
+}
+
+/* Success message styling */
+.success {
+  color: #90EE90; /* Light green */
+  margin-top: 15px;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.3);
+}
+
+/* Error message styling */
+.error {
+  color: #FFB6C1; /* Light red */
+  margin-top: 15px;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.3);
+}
+
+/* Footer styling */
+footer {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  margin-top: auto;
+}
+
+/* Fade in animation for cards */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Social media links section */
+.social-links {
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* Social links heading */
+.social-links h2 {
+  color: #ffeb3b;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Social media icons container */
+.social-links .icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Individual social media link */
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: white;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+/* Facebook brand color */
+.social-links a.facebook {
+  background: #3b5998;
+}
+
+/* Instagram gradient background */
+.social-links a.instagram {
+  background: radial-gradient(circle at 30% 30%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+/* Twitter brand color */
+.social-links a.twitter {
+  background: #1DA1F2;
+}
+
+/* Social media link hover effect */
+.social-links a:hover {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* Specific styling for generate page */
+.content.generate {
+  padding-top: 120px;
+}
+
+/* Specific styling for contact page */
+.contact-card {
+  max-width: 500px;
+}
+
+/* reCAPTCHA container styling */
+.g-recaptcha {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
